@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Speaker cone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M33,47 L41,47 L51,38 L51,70 L41,61 L33,61 Z" />
+
+    <!-- Volume ceiling / cap bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,40 L75,40 L75,44 L57,44 Z" />
+
+    <!-- Capped volume level bars -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,53 L63,53 L63,68 L59,68 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67,47 L71,47 L71,68 L67,68 Z" />
+</vector>

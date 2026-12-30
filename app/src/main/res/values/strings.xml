@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Suppresor</string>
+    <string name="accessibility_service_description">Optional fallback that blocks Volume Up key presses before audio volume spikes past your configured limit.</string>
+</resources>
